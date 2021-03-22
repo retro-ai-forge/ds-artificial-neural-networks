@@ -7,6 +7,8 @@ In this repo we will have a look at artifical neural networks.
 Please work in pairs through all the notebooks in this particular order:
 
 1. [DNN from scratch](01_DNN_from_scratch.ipynb)
+2. [Regression with TensorFlow & Keras](02_Regression_TensorFlow_Keras.ipynb)
+3. [Classification with TensorFlow & Keras](03_Classification_TensorFlow_Keras.ipynb)
 
 
 ## Environment
