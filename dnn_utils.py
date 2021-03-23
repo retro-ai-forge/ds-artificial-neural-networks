@@ -12,7 +12,7 @@ def sigmoid(Z):
         sigmoid function values
     """
     
-    return 1 / (1 + np.exp(Z))
+    return 1 / (1 + np.exp(-Z))
 
 
 def visualize_decision_boundary(X, Y, model, padding=.5, step_size=.01):
@@ -50,5 +50,5 @@ def visualize_decision_boundary(X, Y, model, padding=.5, step_size=.01):
     plt.xlabel('x1')
     plt.ylabel('x2')
     plt.title('Decision boundary')
-    plt.scatter(X[0,:], X[1,:], c=Y)
+    plt.scatter(X[0,:], X[1,:], c=Y, edgecolors='w')
     
