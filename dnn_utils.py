@@ -31,8 +31,8 @@ def visualize_decision_boundary(X, Y, model, padding=.5, step_size=.01):
         and the model's decision boundary
     """
     # Set the feature space boundaries for plotting
-    x_min, x_max = X[0, :].min() - padding, X[0, :].max() + padding
-    y_min, y_max = X[1, :].min() - padding, X[1, :].max() + padding
+    x_min, x_max = X[:, 0].min() - padding, X[:, 0].max() + padding
+    y_min, y_max = X[:, 1].min() - padding, X[:, 1].max() + padding
         
     # Generate a point grid in feature space with step size
     # 'step_size' between points
@@ -50,5 +50,5 @@ def visualize_decision_boundary(X, Y, model, padding=.5, step_size=.01):
     plt.xlabel('x1')
     plt.ylabel('x2')
     plt.title('Decision boundary')
-    plt.scatter(X[0,:], X[1,:], c=Y, edgecolors='w')
+    plt.scatter(X[:,0], X[:,1], c=Y, edgecolors='w')
     
