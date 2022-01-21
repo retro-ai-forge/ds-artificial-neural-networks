@@ -7,5 +7,4 @@ seaborn
 statsmodels
 sklearn
 pydot
-tensorflow
 Keras
