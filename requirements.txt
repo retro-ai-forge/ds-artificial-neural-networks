@@ -8,3 +8,4 @@ statsmodels
 sklearn
 pydot
 Keras
+tensorflow-hub
