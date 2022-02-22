@@ -18,7 +18,7 @@ In this branch, you find the DNN from scratch. You have 1 day to complete this n
 
 If you are finished with the first notebook you can switch the branch into: 
 
-2. ```classification-regression``` next to the Solution notebook for the DNN from scratch you will find the next notebooks regarding classification and regression. The notebooks regarding over- and underfitting, how to save and load models. (Planned for the second day as far as you get you will also have time for this on the third day)
+2. ```classification-regression``` you will find the next notebooks regarding classification and regression. The notebooks regarding over- and underfitting, how to save and load models. (Planned for the second day as far as you get you will also have time for this on the third day)
 3. ```assignment``` Assignment (Day 3).
 
 ## Environment
