@@ -27,6 +27,7 @@ We have to install hdf5:
 
 ```BASH
  brew install hdf5
+ brew install graphviz
 ```
 With the system setup like that, we can go and create our environment and install tensorflow
 
