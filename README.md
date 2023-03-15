@@ -24,7 +24,7 @@ No one is normally creating their own DNN from scratch in python. Typical librar
 
 ### Day 3
 
-On day 3 you have the possibility to implement a Neural Network for of your second project.
+On day 3 you have the possibility to implement a Neural Network for your second project.
 
 6. [DNN Assignment](day_3/06_DNN_Assignment.ipynb)
 
