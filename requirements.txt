@@ -11,3 +11,4 @@ tensorflow-macos
 tensorflow-metal
 Keras
 tensorflow-hub
+tensorflow-docs
