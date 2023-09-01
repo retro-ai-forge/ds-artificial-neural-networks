@@ -42,18 +42,7 @@ With the system setup like that, we can go and create our environment and instal
 pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
-```
-
-If you have just installed hdf5 with brew, then
-```BASH
-export HDF5_DIR=/opt/homebrew/Cellar/hdf5/1.14.1
-```
-If it was already installed, check your version number by navigating to that directory, and if needed, amend it to match the version you already had installed.
-
-
-```BASH
 pip install -U pip
-pip install --no-binary=h5py h5py
 pip install -r requirements.txt
 ```
 
