@@ -46,3 +46,7 @@ pip install -U pip
 pip install -r requirements.txt
 ```
 
+For Windows and Unix users edit the following in the requirements.txt
+1. Remove tensorflow-macos and tensorflow-metal
+2. Add tensorflow
+
