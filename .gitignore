@@ -130,6 +130,10 @@ dmypy.json
 
 # Mac Stuff
 .DS_Store
+__MACOSX
 
 # vscode Stuff
 .vscode
+
+# data folder
+data/
