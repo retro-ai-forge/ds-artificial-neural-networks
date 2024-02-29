@@ -7,8 +7,6 @@ statsmodels==0.13.5
 scikit-learn==1.2.2
 pydot
 protobuf
-tensorflow-macos
-tensorflow-metal
-Keras
+tensorflow
 tensorflow-hub
 tensorflow-docs
