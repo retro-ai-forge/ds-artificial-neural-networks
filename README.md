@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-artificial-neural-networks/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-artificial-neural-networks/actions/workflows/workflow-02.yml)
+
 # Artificial Neural Networks
 
 In this repo we will have a look at artificial neural networks.
