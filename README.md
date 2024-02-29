@@ -1,4 +1,4 @@
-[![Shipping files](https://github.com/neuefische/ds-artificial-neural-networks/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-artificial-neural-networks/actions/workflows/workflow-02.yml)
+[![Shipping files](https://github.com/neuefische/ds-artificial-neural-networks/actions/workflows/workflow-04.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-artificial-neural-networks/actions/workflows/workflow-04.yml)
 
 # Artificial Neural Networks
 
