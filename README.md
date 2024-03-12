@@ -38,7 +38,7 @@ We have to install hdf5:
  brew install hdf5
  brew install graphviz
 ```
-on M1
+With the system setup like that, we can go and create our environment and install tensorflow on M1
 
 ```BASH
 pyenv local 3.11.3
@@ -48,7 +48,7 @@ pip install -U pip
 pip install -r requirements_M1.txt
 ```
 
-With the system setup like that, we can go and create our environment and install tensorflow
+For Windows and Unix users
 
 ```BASH
 pyenv local 3.11.3
@@ -58,7 +58,4 @@ pip install -U pip
 pip install -r requirements.txt
 ```
 
-For Windows and Unix users edit the following in the requirements.txt
-1. Remove tensorflow-macos and tensorflow-metal
-2. Add tensorflow
 
