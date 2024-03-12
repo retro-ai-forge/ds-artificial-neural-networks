@@ -48,6 +48,16 @@ pip install -U pip
 pip install -r requirements.txt
 ```
 
+on M1
+
+```BASH
+pyenv local 3.11.3
+python -m venv .venv
+source .venv/bin/activate
+pip install -U pip
+pip install -r requirements_M1.txt
+```
+
 For Windows and Unix users edit the following in the requirements.txt
 1. Remove tensorflow-macos and tensorflow-metal
 2. Add tensorflow
