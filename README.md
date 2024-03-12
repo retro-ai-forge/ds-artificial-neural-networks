@@ -48,7 +48,7 @@ pip install -U pip
 pip install -r requirements_M1.txt
 ```
 
-For Windows and Unix users
+For Unix users
 
 ```BASH
 pyenv local 3.11.3
@@ -57,5 +57,23 @@ source .venv/bin/activate
 pip install -U pip
 pip install -r requirements.txt
 ```
+For Windows users
 
+For `PowerShell` CLI :
 
+ ```PowerShell
+ pyenv local 3.11.3
+ python -m venv .venv
+ .venv\Scripts\Activate.ps1
+ pip install --upgrade pip
+ pip install -r requirements.txt
+ ```
+
+ For `Git-Bash` CLI :
+ ```
+ pyenv local 3.11.3
+ python -m venv .venv
+ source .venv/Scripts/activate
+ pip install --upgrade pip
+ pip install -r requirements.txt
+ ```
