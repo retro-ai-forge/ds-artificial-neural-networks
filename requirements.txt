@@ -7,6 +7,6 @@ statsmodels==0.13.5
 scikit-learn==1.2.2
 pydot
 protobuf
-tensorflow
+tensorflow==20.15
 tensorflow-hub
 tensorflow-docs
