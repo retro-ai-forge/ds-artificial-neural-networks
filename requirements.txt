@@ -10,3 +10,4 @@ protobuf
 tensorflow==2.15
 tensorflow-hub
 tensorflow-docs
+h5py==3.11.0
