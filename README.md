@@ -51,6 +51,10 @@ pip install -r requirements_M1.txt
 For Unix users
 
 ```BASH
+sudo apt-get install graphviz
+```
+
+```BASH
 pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
