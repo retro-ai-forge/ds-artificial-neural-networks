@@ -38,6 +38,11 @@ We have to install hdf5:
  brew install hdf5
  brew install graphviz
 ```
+Or for Linux:
+```BASH
+sudo apt-get install graphviz
+```
+
 With the system setup like that, we can go and create our environment and install tensorflow on M1
 
 ```BASH
@@ -65,7 +70,7 @@ For `PowerShell` CLI :
  pyenv local 3.11.3
  python -m venv .venv
  .venv\Scripts\Activate.ps1
- pip install --upgrade pip
+python -m pip install --upgrade pip
  pip install -r requirements.txt
  ```
 
@@ -74,6 +79,6 @@ For `PowerShell` CLI :
  pyenv local 3.11.3
  python -m venv .venv
  source .venv/Scripts/activate
- pip install --upgrade pip
+ python -m pip install --upgrade pip
  pip install -r requirements.txt
  ```
