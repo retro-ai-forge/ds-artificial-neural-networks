@@ -30,13 +30,6 @@ Therefore, you will even compute your own back-propagation algorithm. You start 
 
 6. [DNN from scratch](bonus/00_DNN_from_scratch.ipynb) 
 
-## Data
-
-The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run
-
-```sh
-unzip data.zip
-```
 
 ## Set up your Environment
 
@@ -142,3 +135,10 @@ The added **requirements file** contains all libraries and dependencies we need 
     pip install -r requirements.txt
     ```
 
+## Data
+
+The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run
+
+```sh
+unzip data.zip
+```
