@@ -39,7 +39,7 @@ The added **requirements file** contains all libraries and dependencies we need 
 
 **`Note:`**
 
-- If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.
+- If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. silicon shizzle.
 - In some cases it is necessary to install the **graphviz** compiler for the transformers library.
 - make sure to install **hdf5** if you haven't done it before.
 
@@ -73,13 +73,13 @@ The added **requirements file** contains all libraries and dependencies we need 
  
 - `Step_2:` Install the virtual environment and the required packages by following commands:
 
-  > NOTE: for macOS with **M1, M2** chips (other than intel)
+  > NOTE: for macOS with **silicon** chips (other than intel)
     ```BASH
     pyenv local 3.11.3
     python -m venv .venv
     source .venv/bin/activate
     pip install --upgrade pip
-    pip install -r requirements_M1.txt
+    pip install -r requirements_silicon.txt
     ```
   > NOTE: for macOS with **intel** chips
   ```BASH
@@ -103,9 +103,7 @@ The added **requirements file** contains all libraries and dependencies we need 
     
     Then we can go on to install hdf5:
     
-    ```BASH
-     choco install hdf5
-    ```
+  Visit this website [install hdf5](https://www.hdfgroup.org/download-hdf5/)
 
   Restart Your Terminal and then check the **graphviz version**  by running the following commands:
      ```sh
