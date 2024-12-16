@@ -30,55 +30,115 @@ Therefore, you will even compute your own back-propagation algorithm. You start 
 
 6. [DNN from scratch](bonus/00_DNN_from_scratch.ipynb) 
 
-## Environment
 
-We have to install hdf5:
+## Set up your Environment
 
-```BASH
- brew install hdf5
- brew install graphviz
+Please make sure you have forked the repo and set up a new virtual environment.
+
+The added **requirements file** contains all libraries and dependencies we need to execute the NLP notebooks.
+
+**`Note:`**
+
+- If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.
+- In some cases it is necessary to install the **graphviz** compiler for the transformers library.
+- make sure to install **hdf5** if you haven't done it before.
+
+ - Check the **graphviz version**  by run the following commands:
+    ```sh
+    dot -V
+    ```
+    If you haven't installed it yet, begin at `step_1`. Otherwise, proceed to `step_2`.
+
+
+### **`macOS` or  `Linux`** type the following commands : 
+
+- `Step_1:` Update Homebrew and install **hdf5** and **graphviz** by following commands:
+
+    ```BASH
+     brew update
+     brew install graphviz
+    ```
+    Then press ```Y``` for the standard installation.
+    
+    Then we can go on to install hdf5:
+    
+    ```BASH
+     brew install hdf5
+    ```
+
+  Restart Your Terminal and then check the **graphviz version**  by running the following commands:
+     ```sh
+    dot -V
+    ```
+ 
+- `Step_2:` Install the virtual environment and the required packages by following commands:
+
+  > NOTE: for macOS with **M1, M2** chips (other than intel)
+    ```BASH
+    pyenv local 3.11.3
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install --upgrade pip
+    pip install -r requirements_M1.txt
+    ```
+  > NOTE: for macOS with **intel** chips
+  ```BASH
+    pyenv local 3.11.3
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+    
+### **`WindowsOS`** type the following commands :
+
+- `Step_1:` Update chocolatey and install **hdf5** and **graphviz** by following commands:
+
+    ```BASH
+     choco upgrade chocolatey
+     choco install graphviz
+    ```
+    Then press ```Y``` for the standard installation.
+    
+    Then we can go on to install hdf5:
+    
+    ```BASH
+     choco install hdf5
+    ```
+
+  Restart Your Terminal and then check the **graphviz version**  by running the following commands:
+     ```sh
+    dot -V
+    ```
+     
+
+- `Step_2:` Install the virtual environment and the required packages by following commands.
+
+   For `PowerShell` CLI :
+
+    ```PowerShell
+    pyenv local 3.11.3
+    python -m venv .venv
+    .venv\Scripts\Activate.ps1
+    python -m pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+    For `Git-bash` CLI :
+  
+    ```BASH
+    pyenv local 3.11.3
+    python -m venv .venv
+    source .venv/Scripts/activate
+    python -m pip install --upgrade pip
+    pip install -r requirements.txt
+    ```
+
+## Data
+
+The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run.
+
+```sh
+unzip data.zip
 ```
-Or for Linux:
-```BASH
-sudo apt-get install graphviz
-```
-
-With the system setup like that, we can go and create our environment and install tensorflow on M1
-
-```BASH
-pyenv local 3.11.3
-python -m venv .venv
-source .venv/bin/activate
-pip install -U pip
-pip install -r requirements_M1.txt
-```
-
-For Unix users
-
-```BASH
-pyenv local 3.11.3
-python -m venv .venv
-source .venv/bin/activate
-pip install -U pip
-pip install -r requirements.txt
-```
-For Windows users
-
-For `PowerShell` CLI :
-
- ```PowerShell
- pyenv local 3.11.3
- python -m venv .venv
- .venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
- pip install -r requirements.txt
- ```
-
- For `Git-Bash` CLI :
- ```
- pyenv local 3.11.3
- python -m venv .venv
- source .venv/Scripts/activate
- python -m pip install --upgrade pip
- pip install -r requirements.txt
- ```
