@@ -137,7 +137,7 @@ The added **requirements file** contains all libraries and dependencies we need 
 
 ## Data
 
-The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run
+The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run.
 
 ```sh
 unzip data.zip
