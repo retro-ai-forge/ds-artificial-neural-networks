@@ -8,34 +8,36 @@ In this repo we will have a look at artificial neural networks.
 
 Please work in pairs through all the notebooks in this particular order:
 
-### Day 1
+### Day 1 – Dense Neural Networks (DNN)
 
 Typical libraries are pytorch, TensorFlow & Keras. We will use TensorFlow & Keras in this course. The following notebooks will show you how to implement DNN for regression and classification problems. Additionally, you can find the notebooks for dealing with over- and underfitting. And you will find a notebook on how to save and load models.
 
 1. [Regression with TensorFlow & Keras](day_1/01_Regression_TensorFlow_Keras.ipynb)
 2. [Classification with TensorFlow & Keras](day_1/02_Classification_TensorFlow_Keras.ipynb)
-3. [Over- and Underfitting](day_1/03_Overfit_Underfit.ipynb)
-4. [Load Models](day_1/04_Load_saved_Models.ipynb) (optional)
 
-### Day 2
+### Day 2 – Regularisation & Model Persistence
 
-On day 2 you have the possibility to implement a Neural Network for your second project.
+3. [Over- and Underfitting](day_2/03_Overfit_Underfit.ipynb)
+4. [Save & Load Models](day_2/04_Load_saved_Models.ipynb) (optional)
 
-5. [DNN Assignment](day_2/05_DNN_Assignment.ipynb)
+### Day 3 – Convolutions & Transfer Learning
+
+5. [CNN with Keras](day_3/cnn/cnn_keras.ipynb)
+6. [Pretrained Networks & Transfer Learning](day_3/pretrained_transfer_learning/Pretrained_networks+transfer_learning.ipynb)
 
 ### Bonus
 
 No one is normally creating their own DNN from scratch in python. But it could be a useful exercise for some. In this exercise you will build your own deep neural network with some assistance. This should help you to get a better understanding what is going on when "training" a NN.
 Therefore, you will even compute your own back-propagation algorithm. You start this if you finish early on one of the other days, else save it for later review if you are interested.
 
-6. [DNN from scratch](bonus/00_DNN_from_scratch.ipynb) 
+7. [DNN from scratch](bonus/00_DNN_from_scratch.ipynb)
 
 
 ## Set up your Environment
 
 Please make sure you have forked the repo and set up a new virtual environment.
 
-The added **requirements file** contains all libraries and dependencies we need to execute the NLP notebooks.
+The added **requirements file** contains all libraries and dependencies we need to execute these neural-network notebooks.
 
 **`Note:`**
 
@@ -136,7 +138,12 @@ The added **requirements file** contains all libraries and dependencies we need 
 ## Data
 
 The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run.
+- Tabular datasets used in the dense-network notebooks live in `data/` and include:
+  - `boston.csv`
+  - `titanic.csv`
+  - `vehicle_emissions.csv`
 
-```sh
-unzip data.zip
-```
+  ```sh
+  unzip data.zip
+  ```
+- The transfer-learning notebook has its own archive at `day_3/pretrained_transfer_learning/data.zip`; unzip it in that folder before running the notebook.
