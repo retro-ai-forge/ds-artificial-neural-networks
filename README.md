@@ -41,11 +41,11 @@ The added **requirements file** contains all libraries and dependencies we need 
 
 **`Note:`**
 
-- If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. silicon shizzle.
+- If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.
 - In some cases it is necessary to install the **graphviz** compiler for the transformers library.
 - make sure to install **hdf5** if you haven't done it before.
 
- - Check the **graphviz version**  by run the following commands:
+ - Check the **graphviz version** by running the following command:
     ```sh
     dot -V
     ```
@@ -137,7 +137,7 @@ The added **requirements file** contains all libraries and dependencies we need 
 
 ## Data
 
-The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run.
+The dataset for the notebook is stored in the `data.zip` folder. To unzip the data folder directly in the terminal run:
 - Tabular datasets used in the dense-network notebooks live in `data/` and include:
   - `boston.csv`
   - `titanic.csv`
